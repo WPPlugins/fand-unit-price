@@ -1,0 +1,17 @@
+.fandup-shipping-group h4 {
+	padding-inline: 12px;
+}
+
+.fandup-variation-section {
+	clear: both;
+	overflow: hidden;
+	border-top: 1px solid #eee;
+	margin-top: 12px;
+	padding-top: 12px;
+}
+
+.fandup-variation-title {
+	display: block;
+	margin: 0 0 8px !important;
+	font-weight: 600;
+}

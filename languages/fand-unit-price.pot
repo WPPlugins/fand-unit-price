@@ -1,0 +1,72 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Fand Unit Price 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fand-unit-price/\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: fand-unit-price\n"
+
+msgid ""
+"Show the unit price (per kg, litre, metre or square metre) on WooCommerce "
+"product pages, calculated from the net quantity. Compatible with WCFM."
+msgstr ""
+
+msgid "Fand Unit Price"
+msgstr ""
+
+msgid ""
+"A product whose net quantity is exactly equal to the reference unit (for "
+"example 1 kg) shows no unit price, as it would be identical to the total "
+"price. Lengths are shown per metre and areas per square metre."
+msgstr ""
+
+msgid "Price per weight"
+msgstr ""
+
+msgid "Reference unit for products measured in g or kg."
+msgstr ""
+
+msgid "Per kilogram"
+msgstr ""
+
+msgid "Per 100 g"
+msgstr ""
+
+msgid "Price per volume"
+msgstr ""
+
+msgid "Reference unit for products measured in ml, cl or l."
+msgstr ""
+
+msgid "Per litre"
+msgstr ""
+
+msgid "Per 100 ml"
+msgstr ""
+
+msgid "Display format"
+msgstr ""
+
+msgid ""
+"Use {price} for the unit price and {unit} for the reference unit, for "
+"example {price} / {unit}."
+msgstr ""
+
+msgid "Net quantity"
+msgstr ""
+
+msgid ""
+"Quantity contained in the product, for example 250 for a 250 g bag. Leave "
+"empty to hide the unit price."
+msgstr ""
+
+msgid "Net quantity unit"
+msgstr ""
+
+msgid "Leave empty to use the parent product values."
+msgstr ""
+
+msgid "From"
+msgstr ""
