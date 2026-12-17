@@ -28,7 +28,6 @@ Utile pour l'alimentation, les produits pour animaux, les boissons, le vrac, les
 * Compatible avec les thèmes classiques et les thèmes bloc. Le plugin n'ajoute aucun CSS : c'est votre thème qui gère l'apparence.
 * Compatible avec le stockage des commandes haute performance de WooCommerce (HPOS).
 
-
 Le prix unitaire s'affiche sur la fiche produit. Les listes de produits, le panier et la commande ne sont pas couverts dans cette version.
 
 L'extension n'effectue aucune requête externe et ne modifie ni les prix, ni les commandes, ni les stocks.

@@ -28,7 +28,6 @@ Useful for food, pet food, drinks, bulk products, fabrics, flooring and any prod
 * Compatible with classic and block themes. The plugin adds no CSS: your theme styles the output.
 * Compatible with WooCommerce High-Performance Order Storage (HPOS).
 
-
 The unit price is shown on the single product page. Product lists, cart and checkout are not covered in this version.
 
 The plugin makes no external requests and does not change prices, orders or stock.
